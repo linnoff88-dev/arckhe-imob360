@@ -1,4 +1,4 @@
-[![arckhe-imob360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imob360/)
+[![arckhe-imob360 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imob360/guia/index.html)
 
 # Imob360 - Sistema de Gestao Imobiliaria
 
