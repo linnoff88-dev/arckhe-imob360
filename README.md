@@ -1,8 +1,8 @@
 ﻿# Imob360 - Sistema de Gestao Imobiliaria
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -797,7 +797,7 @@ docker compose logs -f
 ## Estrutura do Projeto (Para Desenvolvedores)
 
 ```
-imob360/
+arckhe-imob360/
 â”œâ”€â”€ apps/
 â”‚   â”œâ”€â”€ api/                    # Backend (Express + TypeScript)
 â”‚   â”‚   â”œâ”€â”€ src/
@@ -864,7 +864,7 @@ imob360/
 ### Precisa de Ajuda?
 
 - **Documentacao**: Voce esta aqui!
-- **Issues**: [github.com/linnoff88-dev/imob360/issues](https://github.com/linnoff88-dev/imob360/issues)
+- **Issues**: [github.com/linnoff88-dev/arckhe-imob360/issues](https://github.com/linnoff88-dev/arckhe-imob360/issues)
 - **E-mail**: suporte@imob360.com.br
 
 ### Contribuicoes
@@ -886,6 +886,6 @@ Software proprietario. Todos os direitos reservados.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

@@ -1,5 +1,5 @@
 {
-  "name": "@imob360/shared",
+  "name": "@arckhe-imob360/shared",
   "version": "1.0.0",
   "private": true,
   "main": "./dist/index.js",

@@ -1,4 +1,4 @@
-import { PrismaClient } from '@imob360/database';
+import { PrismaClient } from '@arckhe-imob360/database';
 
 const globalForPrisma = globalThis as unknown as {
   prisma: PrismaClient | undefined;

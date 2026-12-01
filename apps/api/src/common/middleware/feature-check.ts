@@ -2,7 +2,7 @@ import { Request, Response, NextFunction } from 'express';
 import { prisma } from '../../config/database.js';
 import { redis } from '../../config/redis.js';
 import { AppError } from './error-handler.js';
-import { FEATURES } from '@imob360/shared';
+import { FEATURES } from '@arckhe-imob360/shared';
 
 type FeatureCode = keyof typeof FEATURES;
 

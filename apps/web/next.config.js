@@ -2,7 +2,7 @@
 const nextConfig = {
   reactStrictMode: true,
   output: 'standalone',
-  transpilePackages: ['@imob360/shared'],
+  transpilePackages: ['@arckhe-imob360/shared'],
   images: {
     domains: [
       'localhost',

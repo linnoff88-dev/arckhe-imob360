@@ -1,5 +1,5 @@
 {
-  "name": "@imob360/web",
+  "name": "@arckhe-imob360/web",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@imob360/shared": "workspace:*",
+    "@arckhe-imob360/shared": "workspace:*",
     "@hookform/resolvers": "^3.3.2",
     "@radix-ui/react-alert-dialog": "^1.0.5",
     "@radix-ui/react-avatar": "^1.0.4",
